@@ -41,3 +41,9 @@ This creates a `.vsix` file.
 3. Click the "..." menu at the top right
 4. Choose "Install from VSIX..."
 5. Select the `daily-X.X.X.vsix` file
+
+## Development Notes
+
+Built with assistance from [solveit](https://solveit.fast.ai/)
+
+For the full dialog [click here](https://share.solve.it.com/d/a593a00e2013c0db675e4bad7c36e289)
